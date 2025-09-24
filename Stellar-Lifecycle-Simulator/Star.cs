@@ -17,9 +17,17 @@ namespace StarLifeCycleSimulator
             this.brightness = 1.0;
         }
 
-        public Star(string name) : this(name, "unknown")
+        public Star(string name)
+            : this(name, "unknown")
         {
             Console.WriteLine("Star type set to default: unknown");
         }
+
+        void Shine()
+        {
+            Console.WriteLine($"Star {this.name} is shining with brightness {this.brightness}");
+        }
+
+        
     }
 }
