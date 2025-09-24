@@ -1,4 +1,5 @@
 ﻿using System;
+using StarLifeCycleSimulator;
 
 namespace StarLifecycleSimulator
 {
@@ -8,15 +9,15 @@ namespace StarLifecycleSimulator
         {
             /* Star Simulations */
 
-            // Star sun = new Star("Sun", "G-Type");
-            // sun.Shine();
-            // sun.GrowOlder();
-            // sun.Shine();
-            // sun.Supernova();
+            Star sun = new Star("Sun", "G-Type");
+            sun.Shine();
+            sun.GrowOlder();
+            sun.Shine();
+            sun.Supernova();
 
-            // Star unknownStar = new Star("Mystery Star");
-            // unknownStar.Shine();
-            // unknownStar.GrowOlder();
+            Star unknownStar = new Star("Mystery Star");
+            unknownStar.Shine();
+            unknownStar.GrowOlder();
         }
     }
 }

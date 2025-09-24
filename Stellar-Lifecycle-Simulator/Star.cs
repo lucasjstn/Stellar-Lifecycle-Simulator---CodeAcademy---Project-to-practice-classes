@@ -23,15 +23,20 @@ namespace StarLifeCycleSimulator
             Console.WriteLine("Star type set to default: unknown");
         }
 
-        void Shine()
+        public void Shine()
         {
             Console.WriteLine($"Star {this.name} is shining with brightness {this.brightness}");
         }
 
-        void GrowOlder()
+        public void GrowOlder()
         {
             this.ageInBillions += 1;
             this.brightness -= this.brightness * 0.10;
+        }
+
+        public void Supernova()
+        {
+            Console.WriteLine($"Star {name} has exploded in a supernova");
         }
     }
 }
